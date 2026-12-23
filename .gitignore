@@ -1,0 +1,31 @@
+# Environment variables & secret lokal
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# Cloudflare Workers / Wrangler lokal
+.wrangler/
+wrangler.toml
+wrangler.json
+wrangler.jsonc
+wrangler.local.*
+
+# Dependencies & build
+node_modules/
+dist/
+build/
+
+# Log & file sementara
+*.log
+npm-debug.log*
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
